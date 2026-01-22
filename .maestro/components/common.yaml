@@ -1,0 +1,4 @@
+---
+- waitForAnimationToEnd
+- runFlow:
+    file: ../components/permissions.yaml

@@ -1,0 +1,12 @@
+---
+- launchApp
+
+# Skip login nếu có
+- tapOn:
+    text: "Skip"
+    optional: true
+
+- assertVisible:
+    anyOf:
+      - "Flights"
+      - "Hotels"

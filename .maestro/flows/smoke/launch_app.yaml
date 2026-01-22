@@ -1,0 +1,13 @@
+appId: com.traveloka.android
+---
+- launchApp
+
+# Chờ app load
+- waitForAnimationToEnd
+
+# Assert app mở thành công (text generic, tránh flaky)
+- assertVisible:
+    anyOf:
+      - "Flights"
+      - "Hotels"
+      - "Things to Do"

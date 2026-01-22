@@ -1,0 +1,8 @@
+---
+- tapOn:
+    text: "Allow"
+    optional: true
+
+- tapOn:
+    text: "While using the app"
+    optional: true
